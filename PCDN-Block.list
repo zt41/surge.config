@@ -1,5 +1,5 @@
 # PCDN-Block (cleaned for RULE-SET / rule-provider use)
-# Source: https://github.com/DuoJLa/Loon/blob/main/pcdn-block/PCDN-Block.list
+# Source: https://github.com/DuoJLa/Loon/blob/main/bilibili-pcdn-block/PCDN-Block.list
 # Auto-synced daily: rules below carry no policy; reference with REJECT.
 DOMAIN-SUFFIX,solseedr.cn
 DOMAIN-SUFFIX,solseed.cn
